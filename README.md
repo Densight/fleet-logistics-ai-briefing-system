@@ -156,7 +156,7 @@ Densight Labs is Pakistan's Institute of Applied Artificial Intelligence. We hel
 
 We use our proprietary ADAPT Framework to take organizations from AI-curious to AI-deployed, with measurable outcomes and sustainable implementations.
 
-**Learn more:** https://densight.co
+**Learn more:** https://densightlabs.com
 
 ---
 
